@@ -1,0 +1,6 @@
+{
+  "name": "orchestration-test",
+  "framework": "nextjs",
+  "version": "2.0.0-beta",
+  "github_repo": "https://github.com/Michael-Abril/orchestration-test"
+}
